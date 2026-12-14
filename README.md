@@ -34,3 +34,7 @@
   <a href="https://afdian.com/a/nDhnzr6r"><img src="https://img.shields.io/badge/Afdian-nDhnzr6r-946CE6" alt="Afdian" /></a>
   <a href="mailto:nDhnzr6r@126.com"><img src="https://img.shields.io/badge/Email-nDhnzr6r%40126.com-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+我讨厌 @Raiden-MeixElysia。
+
+其他讨厌的人请查看[讨厌的人列表](https://github.com/nDhnzr6r/nDhnzr6r/blob/main/%E8%AE%A8%E5%8E%8C%E7%9A%84%E4%BA%BA%E5%88%97%E8%A1%A8.md)。
