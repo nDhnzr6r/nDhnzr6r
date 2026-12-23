@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/midnight-small.webp?v=3">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/midnight.webp?v=3">
-  <source media="(max-width: 700px)" srcset="assets/midnight-small.svg?v=3">
-  <img width="100%" src="assets/midnight.svg?v=3" alt="nDhnzr6r · 我们都有美好的未来。高中生，接触编程八年，想做什么就做什么。">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/rain-note-small.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/rain-note.webp">
+  <source media="(max-width: 700px)" srcset="assets/rain-note-small.svg">
+  <img width="100%" src="assets/rain-note.svg" alt="nDhnzr6r · 我们都有美好的未来。高中生，接触编程八年，想做什么就做什么。">
 </picture>
 
 <picture>
