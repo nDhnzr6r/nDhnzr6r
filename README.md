@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="以猫咪散步照片为背景的个人主页横幅，带有动画字符与签名" />
+<img src="assets/profile-cat.jpg" width="100%" alt="猫咪在户外散步" />
+
+<img src="assets/hero.svg" width="100%" alt="代码终端风格的字符动画：我们都有美好的未来" />
 
 ### nDhnzr6r
 
