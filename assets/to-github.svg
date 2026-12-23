@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140" height="120" viewBox="0 0 140 120" role="img" aria-labelledby="title">
+<title id="title">GitHub</title>
+<defs>
+
+</defs>
+<style>
+text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+
+.name{fill:#657e94}
+@media(prefers-color-scheme:dark){.name{fill:#73889e}}
+.flare,.signal{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.gh{animation:wave 6s ease-in-out var(--d) infinite}
+.tv{animation:pop 6s ease-in-out var(--d) infinite}
+.x{animation:draw 6s ease-in-out var(--d) infinite}
+.bolt{animation:beat 6s ease-in-out var(--d) infinite}
+.letter{animation:open 6s ease-in-out var(--d) infinite}
+.flare{animation:flash 6s ease-in-out var(--d) infinite}
+.sparkle{animation:shimmer 5.6s ease-in-out var(--d) infinite}
+.signal{animation:signal 6s ease-in-out var(--d) infinite}
+}
+@keyframes wave{0%,28%,100%{transform:none}8%,21%{transform:rotate(8deg) translateY(-3px)}15%{transform:rotate(-7deg) translateY(-3px)}}
+@keyframes pop{0%,20%,100%{transform:none}6%{transform:scale(1.04,.91)}12%{transform:scale(.98,1.04) translateY(-4px)}}
+@keyframes draw{0%,27%,100%{transform:none;opacity:1}9%{transform:translateY(-3px) scale(.88);opacity:.65}17%{transform:translateY(-3px) scale(1.04)}}
+@keyframes beat{0%,20%,100%,10%{transform:none}6%,14%{transform:scale(1.115)}}
+@keyframes open{0%,28%,100%{transform:none}10%,18%{transform:translateY(-4px) rotate(-8deg)}}
+@keyframes flash{0%,24%,100%{opacity:0}12%{opacity:1;transform:translate(4px,-3px)}}
+@keyframes signal{0%,28%,100%{opacity:0}12%{opacity:.95}28%{transform:translate(16px,-14px)}}
+@keyframes shimmer{0%,100%{opacity:.26}44%{opacity:1}}
+
+</style>
+<g style="--d:-5.80s"><g transform="translate(70 44)"><g class="gh"><g transform="scale(1.92) translate(-12 -12)"><!-- Simple Icons, https://simpleicons.org, CC0-1.0 -->
+<path fill="#7694b6" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></g></g></g><path class="flare" d="M96 8Q96 20 107 20Q96 20 96 31Q96 20 85 20Q96 20 96 8Z" fill="#d99e59"/><path class="sparkle" d="M33 46l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#849fb8"/><path transform="translate(17.6638 106) skewX(0) scale(0.027 -0.027)" class="name" d="M432 -18Q318 -18 232 29Q145 77 97 164Q49 252 49 371Q49 489 98 575Q147 662 235 709Q323 757 438 757Q504 757 556 743Q608 728 654 701L653 529H599L550 724L619 698V658Q577 691 540 706Q503 720 455 720Q379 720 319 680Q259 641 224 563Q189 485 189 369Q189 260 223 182Q256 103 314 61Q373 18 447 18Q486 18 521 27Q556 35 591 51L545 21V100Q545 166 544 229Q543 293 541 359H675Q674 297 672 234Q671 170 671 97V47Q613 13 557 -3Q501 -18 432 -18ZM431 327V359H740V327L622 312H570Z"/><path transform="translate(39.0365 106) skewX(0) scale(0.027 -0.027)" class="name" d="M40 0V30L147 40H204L311 30V0ZM112 0Q113 25 114 67Q115 109 115 154Q116 199 116 234V305Q116 355 115 392Q114 429 112 465L32 471V496L232 547L245 538L241 387V234Q241 199 242 154Q242 109 243 67Q244 25 245 0ZM173 655Q143 655 121 675Q100 694 100 726Q100 756 121 776Q143 796 173 796Q203 796 225 776Q246 756 246 726Q246 694 225 675Q203 655 173 655Z"/><path transform="translate(49.3835 106) skewX(0) scale(0.027 -0.027)" class="name" d="M167 493V532H362V493ZM244 -16Q174 -16 138 19Q103 54 103 129Q103 157 103 179Q104 201 104 230V493H14V524L126 535L107 522L150 692H232L229 516V505V123Q229 80 247 60Q264 41 296 41Q316 41 332 48Q348 55 368 69L383 53Q362 20 328 2Q293 -16 244 -16Z"/><path transform="translate(60.8718 106) skewX(0) scale(0.027 -0.027)" class="name" d="M46 0V32L193 46H219L370 32V0ZM140 0Q142 85 142 171Q143 257 143 345V393Q143 480 142 566Q142 653 140 738H279Q277 654 276 567Q276 480 276 393V366Q276 264 276 175Q277 86 279 0ZM210 361V397H654V361ZM492 0V32L642 46H668L816 32V0ZM583 0Q586 85 586 174Q587 262 587 366V393Q587 480 586 566Q586 653 583 738H722Q721 654 720 567Q720 480 720 393V345Q720 259 720 172Q721 86 722 0ZM46 706V738H370V706L219 693H193ZM492 706V738H816V706L668 693H642Z"/><path transform="translate(85.1588 106) skewX(0) scale(0.027 -0.027)" class="name" d="M257 -16Q183 -16 142 29Q101 75 102 188L104 495L133 474L29 491V518L222 542L233 531L228 387V179Q228 110 252 83Q275 56 317 56Q361 56 400 83Q438 109 469 152L501 103H457Q419 51 370 18Q320 -16 257 -16ZM449 -12 444 110V113L447 480L374 491V515L564 542L574 531L570 387V35L640 28V-1Z"/><path transform="translate(104.352 106) skewX(0) scale(0.027 -0.027)" class="name" d="M39 0V30L113 36Q114 65 114 100Q114 135 114 171Q115 206 115 234V746L35 752V779L227 817L241 808L238 649V460L241 450V79V78L221 -12ZM397 -16Q347 -16 301 9Q255 34 218 89H207L225 107Q256 73 285 59Q314 44 347 44Q385 44 418 64Q451 84 471 134Q491 184 491 271Q491 386 451 438Q411 490 350 490Q329 490 307 484Q285 479 261 462Q236 445 205 410L193 439H211Q253 496 303 522Q354 548 409 548Q471 548 520 516Q568 483 597 420Q625 358 625 270Q625 188 596 123Q567 59 516 21Q465 -16 397 -16Z"/></g>
+</svg>

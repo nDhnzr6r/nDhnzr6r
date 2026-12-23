@@ -1,19 +1,14 @@
 <picture>
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/crossing-small.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/crossing.webp">
-  <source media="(max-width: 700px)" srcset="assets/crossing-small.svg">
-  <img width="100%" src="assets/crossing.svg" alt="nDhnzr6r · 我们都有美好的未来">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/midnight-small.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/midnight.webp">
+  <source media="(max-width: 700px)" srcset="assets/midnight-small.svg">
+  <img width="100%" src="assets/midnight.svg" alt="nDhnzr6r · 我们都有美好的未来。我还在读高中，2019 年开始学编程。平时爱折腾 AI，也给自己写点小程序。在「拾字」里，凌晨四点才算第二天。这样，过了零点也能接着默写。">
 </picture>
 
 <p align="center">
-  <strong>高中生，写代码七年。</strong><br>
-  想干什么就做什么。<br>
-  最近在探索 AI 工具和开源生态。
-</p>
-
-<p align="center">
-  <code>Python</code> <code>C++</code> <code>JavaScript</code><br>
-  <code>HTML</code> <code>CSS</code> <code>Git</code> <code>VS Code</code>
+  <a href="https://github.com/nDhnzr6r/shizi"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/shizi-small.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/shizi.webp"><source media="(max-width: 700px)" srcset="assets/shizi-small.svg"><img width="31%" src="assets/shizi.svg" alt="拾字，练习默写"></picture></a>
+  <a href="https://github.com/nDhnzr6r/chengji"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/chengji-small.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/chengji.webp"><source media="(max-width: 700px)" srcset="assets/chengji-small.svg"><img width="31%" src="assets/chengji.svg" alt="成迹，查看成绩走势"></picture></a>
+  <a href="https://github.com/nDhnzr6r/exam-gap-map"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/exam-gap-map-small.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/exam-gap-map.webp"><source media="(max-width: 700px)" srcset="assets/exam-gap-map-small.svg"><img width="31%" src="assets/exam-gap-map.svg" alt="高中试卷失分诊断，找出哪一步出错"></picture></a>
 </p>
 
 <picture>
@@ -24,18 +19,16 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/nDhnzr6r">GitHub</a> · <a href="https://space.bilibili.com/591812163">Bilibili</a> · <a href="https://x.com/nDhnzr6r">X</a> · <a href="https://afdian.com/a/nDhnzr6r">爱发电</a> · <a href="mailto:nDhnzr6r@126.com">邮箱</a><br>
-  <sub>全平台同名：nDhnzr6r</sub>
+  <a href="https://github.com/nDhnzr6r"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/to-github.webp"><img width="18%" src="assets/to-github.svg" alt="GitHub"></picture></a>
+  <a href="https://space.bilibili.com/591812163"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/to-bilibili.webp"><img width="18%" src="assets/to-bilibili.svg" alt="Bilibili"></picture></a>
+  <a href="https://x.com/nDhnzr6r"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/to-x.webp"><img width="18%" src="assets/to-x.svg" alt="X"></picture></a>
+  <a href="https://afdian.com/a/nDhnzr6r"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/to-afdian.webp"><img width="18%" src="assets/to-afdian.svg" alt="爱发电"></picture></a>
+  <a href="mailto:nDhnzr6r@126.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/to-mail.webp"><img width="18%" src="assets/to-mail.svg" alt="邮箱"></picture></a>
 </p>
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/mountains-small.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mountains.webp">
-  <source media="(max-width: 700px)" srcset="assets/mountains-small.svg">
-  <img width="100%" src="assets/mountains.svg" alt="用代码表达言语的魅力，用代码书写山河的壮丽">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/starlight-small.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/starlight.webp">
+  <source media="(max-width: 700px)" srcset="assets/starlight-small.svg">
+  <img width="100%" src="assets/starlight.svg" alt="用代码表达言语的魅力，用代码书写山河的壮丽">
 </picture>
-
-<details>
-  <summary>个人附注</summary>
-  <p><sub>我讨厌 @Raiden-MeixElysia。其他讨厌的人请查看<a href="https://github.com/nDhnzr6r/nDhnzr6r/blob/main/%E8%AE%A8%E5%8E%8C%E7%9A%84%E4%BA%BA%E5%88%97%E8%A1%A8.md">讨厌的人列表</a>。</sub></p>
-</details>

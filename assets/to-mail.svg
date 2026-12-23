@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140" height="120" viewBox="0 0 140 120" role="img" aria-labelledby="title">
+<title id="title">邮箱</title>
+<defs>
+
+</defs>
+<style>
+text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+
+.name{fill:#657e94}
+@media(prefers-color-scheme:dark){.name{fill:#73889e}}
+.flare,.signal{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.gh{animation:wave 6s ease-in-out var(--d) infinite}
+.tv{animation:pop 6s ease-in-out var(--d) infinite}
+.x{animation:draw 6s ease-in-out var(--d) infinite}
+.bolt{animation:beat 6s ease-in-out var(--d) infinite}
+.letter{animation:open 6s ease-in-out var(--d) infinite}
+.flare{animation:flash 6s ease-in-out var(--d) infinite}
+.sparkle{animation:shimmer 5.6s ease-in-out var(--d) infinite}
+.signal{animation:signal 6s ease-in-out var(--d) infinite}
+}
+@keyframes wave{0%,28%,100%{transform:none}8%,21%{transform:rotate(8deg) translateY(-3px)}15%{transform:rotate(-7deg) translateY(-3px)}}
+@keyframes pop{0%,20%,100%{transform:none}6%{transform:scale(1.04,.91)}12%{transform:scale(.98,1.04) translateY(-4px)}}
+@keyframes draw{0%,27%,100%{transform:none;opacity:1}9%{transform:translateY(-3px) scale(.88);opacity:.65}17%{transform:translateY(-3px) scale(1.04)}}
+@keyframes beat{0%,20%,100%,10%{transform:none}6%,14%{transform:scale(1.115)}}
+@keyframes open{0%,28%,100%{transform:none}10%,18%{transform:translateY(-4px) rotate(-8deg)}}
+@keyframes flash{0%,24%,100%{opacity:0}12%{opacity:1;transform:translate(4px,-3px)}}
+@keyframes signal{0%,28%,100%{opacity:0}12%{opacity:.95}28%{transform:translate(16px,-14px)}}
+@keyframes shimmer{0%,100%{opacity:.26}44%{opacity:1}}
+
+</style>
+<g style="--d:-1.40s"><g transform="translate(70 44)"><g class="letter"><g transform="scale(1.92) translate(-12 -12)"><g fill="none" stroke="#d28252" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="4.5" width="22" height="16" rx="2.4"/><path d="M2 6l10 8 10 -8M2 19l6 -6M22 19l-6 -6"/></g></g></g></g><path class="signal" d="M89 24l25 -11 -9 18 -4 -9 -8 4Z" fill="#d5a078"/><path class="sparkle" d="M33 46l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#849fb8"/><path transform="translate(42.5 106) skewX(0) scale(0.027 -0.027)" class="name" d="M596 815 715 759H702V-55Q702 -59 691 -67Q681 -75 662 -82Q642 -89 615 -89H596V759ZM869 759V730H648V759ZM814 759 873 816 985 714Q974 700 939 700Q925 674 906 640Q887 607 865 571Q843 535 821 501Q799 467 778 441Q841 403 879 357Q918 311 935 263Q953 215 953 170Q954 118 938 81Q923 44 887 23Q851 3 789 1Q789 18 787 36Q786 55 782 70Q779 85 774 92Q768 100 754 107Q740 113 720 117V131Q737 131 762 131Q786 131 799 131Q813 131 822 136Q835 143 842 158Q849 174 849 201Q849 259 827 320Q805 382 753 438Q762 468 773 510Q783 551 793 596Q803 642 812 684Q821 727 826 759ZM422 628 470 682 570 603Q565 597 554 591Q543 586 527 583V-21Q527 -24 514 -32Q501 -40 482 -46Q464 -52 447 -52H432V628ZM158 -25Q158 -31 147 -39Q136 -48 118 -54Q100 -60 79 -60H63V628V672L163 628H465V599H158ZM376 821Q374 811 367 804Q359 796 340 793V44H246V835ZM471 61V32H109V61ZM472 357V329H109V357Z"/><path transform="translate(70.5 106) skewX(0) scale(0.027 -0.027)" class="name" d="M39 418H340L393 490Q393 490 409 476Q426 462 448 443Q471 423 489 405Q485 389 462 389H47ZM204 578 348 564Q347 554 339 546Q331 539 311 536V-55Q311 -60 298 -68Q284 -75 265 -81Q245 -87 224 -87H204ZM187 418H306V402Q274 283 206 186Q138 89 35 16L24 29Q66 80 98 144Q129 207 152 277Q174 347 187 418ZM312 342Q373 325 408 302Q442 278 456 253Q469 229 467 208Q465 186 451 174Q437 161 416 160Q396 160 374 179Q371 205 359 234Q348 262 333 289Q318 316 302 336ZM548 354H853V325H548ZM549 185H860V157H549ZM556 12H872V-16H556ZM502 516V561L610 516H854V488H606V-48Q606 -54 593 -63Q581 -71 561 -78Q542 -85 519 -85H502ZM802 516H792L844 571L946 491Q942 486 932 480Q922 475 908 472V-44Q908 -48 894 -55Q879 -62 858 -69Q838 -75 819 -75H802ZM181 849 317 801Q313 792 304 787Q294 781 277 782Q234 693 173 627Q113 562 41 522L30 531Q77 587 118 671Q159 755 181 849ZM244 710Q298 699 327 681Q357 662 367 641Q378 621 374 602Q369 584 355 572Q341 561 321 561Q302 562 282 579Q281 612 267 646Q252 681 235 704ZM564 848 705 799Q701 790 691 784Q681 779 665 780Q623 705 568 648Q514 591 453 555L441 564Q477 615 511 691Q544 767 564 848ZM646 713Q703 705 736 687Q770 669 783 648Q796 626 794 606Q792 586 778 573Q764 559 744 558Q724 557 702 573Q700 609 680 646Q659 683 636 707ZM191 721H370L420 789Q420 789 436 775Q451 762 473 744Q494 726 511 709Q507 693 485 693H191ZM550 721H810L866 792Q866 792 884 779Q901 765 925 746Q949 727 968 709Q965 693 941 693H550Z"/></g>
+</svg>
