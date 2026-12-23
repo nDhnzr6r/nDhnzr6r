@@ -1,15 +1,9 @@
 <picture>
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/midnight-small.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/midnight.webp">
-  <source media="(max-width: 700px)" srcset="assets/midnight-small.svg">
-  <img width="100%" src="assets/midnight.svg" alt="nDhnzr6r · 我们都有美好的未来。我还在读高中，2019 年开始学编程。平时爱折腾 AI，也给自己写点小程序。在「拾字」里，凌晨四点才算第二天。这样，过了零点也能接着默写。">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/midnight-small.webp?v=3">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/midnight.webp?v=3">
+  <source media="(max-width: 700px)" srcset="assets/midnight-small.svg?v=3">
+  <img width="100%" src="assets/midnight.svg?v=3" alt="nDhnzr6r · 我们都有美好的未来。高中生，接触编程八年，想做什么就做什么。">
 </picture>
-
-<p align="center">
-  <a href="https://github.com/nDhnzr6r/shizi"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/shizi-small.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/shizi.webp"><source media="(max-width: 700px)" srcset="assets/shizi-small.svg"><img width="31%" src="assets/shizi.svg" alt="拾字，练习默写"></picture></a>
-  <a href="https://github.com/nDhnzr6r/chengji"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/chengji-small.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/chengji.webp"><source media="(max-width: 700px)" srcset="assets/chengji-small.svg"><img width="31%" src="assets/chengji.svg" alt="成迹，查看成绩走势"></picture></a>
-  <a href="https://github.com/nDhnzr6r/exam-gap-map"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/exam-gap-map-small.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/exam-gap-map.webp"><source media="(max-width: 700px)" srcset="assets/exam-gap-map-small.svg"><img width="31%" src="assets/exam-gap-map.svg" alt="高中试卷失分诊断，找出哪一步出错"></picture></a>
-</p>
 
 <picture>
   <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/roofs-small.webp">
@@ -32,3 +26,8 @@
   <source media="(max-width: 700px)" srcset="assets/starlight-small.svg">
   <img width="100%" src="assets/starlight.svg" alt="用代码表达言语的魅力，用代码书写山河的壮丽">
 </picture>
+
+<details>
+  <summary>个人附注</summary>
+  <p><sub>我讨厌 @Raiden-MeixElysia。其他讨厌的人请查看<a href="https://github.com/nDhnzr6r/nDhnzr6r/blob/main/%E8%AE%A8%E5%8E%8C%E7%9A%84%E4%BA%BA%E5%88%97%E8%A1%A8.md">讨厌的人列表</a>。</sub></p>
+</details>
