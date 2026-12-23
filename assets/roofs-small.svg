@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-labelledby="title" xml:space="preserve">
+<title id="title">Two cats on the rooftops | nDhnzr6r</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',Menlo,'Courier New',monospace;font-weight:600;font-variant-ligatures:none;white-space:pre;fill:currentColor}
+.sky{color:#5789ac}.glass{color:#d8873e}.cool{color:#2885a5}.warm{color:#ca653a}.roof{color:#607e99}.star{color:#ce803b}
+.shut,.squint,.other,.last,.comet{opacity:0}
+@media(prefers-color-scheme:dark){.sky{color:#658aaa}.glass{color:#cf8645}.cool{color:#2488a5}.warm{color:#cf683d}.roof{color:#718daa}.star{color:#da8f52}}
+.cool,.warm{stroke:currentColor;stroke-width:.35px}
+@media(prefers-reduced-motion:no-preference){
+ .blink{animation:blink 6.4s steps(1) var(--time) infinite}
+ .shut{animation:shut 6.4s steps(1) var(--time) infinite}
+ .squint{animation:squint 6.4s steps(1) var(--time) infinite}
+ .first{animation:tail-one 3.2s steps(1) var(--time) infinite}
+ .other{animation:tail-two 3.2s steps(1) var(--time) infinite}
+ .last{animation:tail-three 3.2s steps(1) var(--time) infinite}
+ .glow{animation:light 4.5s ease-in-out var(--time) infinite}
+ .purr{animation:purr 3.2s ease-in-out var(--time) infinite}
+ .drift{animation:drift 6s linear var(--time) infinite}
+ .comet{animation:comet 9s linear var(--time) infinite}
+ .wave{animation:wave 7s ease-in-out var(--time) infinite}
+ .chimney{animation:smoke 4.8s linear var(--time) infinite}
+}
+@keyframes blink{0%,40%,61%,89%{opacity:1}37%,58%,79%{opacity:0}}
+@keyframes shut{0%,40%,61%{opacity:0}37%,58%{opacity:1}}
+@keyframes squint{0%,89%{opacity:0}79%{opacity:1}}
+@keyframes tail-one{0%,84%{opacity:1}22%{opacity:0}}
+@keyframes tail-two{0%,48%,84%{opacity:0}22%,67%{opacity:1}}
+@keyframes tail-three{0%,67%{opacity:0}48%{opacity:1}}
+@keyframes light{0%,100%{opacity:.38}50%{opacity:1}}
+@keyframes purr{0%,100%{transform:none}50%{transform:translateY(-2.6px)}}
+@keyframes drift{0%{transform:translateY(-14px);opacity:0}34%{opacity:.8}79%,100%{transform:translate(-8px,48px);opacity:0}}
+@keyframes comet{0%{opacity:0;transform:translate(90px,-24px)}4%{opacity:1}20%,100%{opacity:0;transform:translate(-220px,66px)}}
+@keyframes wave{0%,25%,100%{opacity:0;transform:none}6%{opacity:1}24%{opacity:0;transform:translateY(-22px)}}
+@keyframes smoke{0%{opacity:0}26%{opacity:.9}65%,100%{opacity:0;transform:translate(14px,-31px)}}
+</style>
+<g class="sky "><text x="10" y="133" font-size="15" textLength="70" lengthAdjust="spacingAndGlyphs">_______</text></g>
+<g class="warm glow" style="--time:-4.75s"><text x="20" y="120" font-size="14" textLength="10" lengthAdjust="spacingAndGlyphs">+</text></g>
+<g class="sky "><text x="20" y="132" font-size="14" textLength="10" lengthAdjust="spacingAndGlyphs">|</text></g>
+<g class="roof "><text x="40" y="132" font-size="14" textLength="30" lengthAdjust="spacingAndGlyphs">|_|</text></g>
+<g class="sky chimney" style="--time:-0.00s"><text x="50" y="117" font-size="14" textLength="10" lengthAdjust="spacingAndGlyphs">~</text></g>
+<g class="sky chimney" style="--time:-1.60s"><text x="50" y="117" font-size="14" textLength="10" lengthAdjust="spacingAndGlyphs">~</text></g>
+<g class="sky chimney" style="--time:-3.20s"><text x="50" y="117" font-size="14" textLength="10" lengthAdjust="spacingAndGlyphs">~</text></g>
+<g class="sky "><text x="10" y="148" font-size="15" textLength="70" lengthAdjust="spacingAndGlyphs">|     |</text></g>
+<g class="glass glow" style="--time:-1.47s"><text x="20" y="147" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">:</text></g>
+<g class="glass glow" style="--time:-0.33s"><text x="40" y="147" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">+</text></g>
+<g class="glass glow" style="--time:-3.16s"><text x="50" y="147" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">:</text></g>
+<g class="sky "><text x="10" y="163" font-size="15" textLength="70" lengthAdjust="spacingAndGlyphs">|     |</text></g>
+<g class="glass glow" style="--time:-2.17s"><text x="30" y="162" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">+</text></g>
+<g class="glass glow" style="--time:-4.53s"><text x="40" y="162" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">=</text></g>
+<g class="sky "><text x="10" y="178" font-size="15" textLength="70" lengthAdjust="spacingAndGlyphs">|     |</text></g>
+<g class="sky glow" style="--time:-1.86s"><text x="20" y="177" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">+</text></g>
+<g class="glass glow" style="--time:-2.04s"><text x="40" y="177" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">+</text></g>
+<g class="sky glow" style="--time:-1.84s"><text x="50" y="177" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">o</text></g>
+<g class="glass glow" style="--time:-4.25s"><text x="60" y="177" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">=</text></g>
+<g class="sky "><text x="460" y="148" font-size="15" textLength="40" lengthAdjust="spacingAndGlyphs">____</text></g>
+<g class="sky "><text x="460" y="163" font-size="15" textLength="40" lengthAdjust="spacingAndGlyphs">|  |</text></g>
+<g class="glass glow" style="--time:-1.73s"><text x="470" y="162" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">o</text></g>
+<g class="glass glow" style="--time:-3.11s"><text x="480" y="162" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">:</text></g>
+<g class="sky "><text x="460" y="178" font-size="15" textLength="40" lengthAdjust="spacingAndGlyphs">|  |</text></g>
+<g class="glass glow" style="--time:-1.34s"><text x="470" y="177" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">o</text></g>
+<g class="sky "><text x="510" y="148" font-size="15" textLength="30" lengthAdjust="spacingAndGlyphs">___</text></g>
+<g class="sky "><text x="510" y="163" font-size="15" textLength="30" lengthAdjust="spacingAndGlyphs">| |</text></g>
+<g class="glass glow" style="--time:-0.51s"><text x="520" y="162" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">=</text></g>
+<g class="sky "><text x="510" y="178" font-size="15" textLength="30" lengthAdjust="spacingAndGlyphs">| |</text></g>
+<g class="star glow" style="--time:-1.87s"><text x="506.827" y="21" font-size="18" textLength="10" lengthAdjust="spacingAndGlyphs">*</text></g>
+<g class="sky glow" style="--time:-0.38s"><text x="475.493" y="38" font-size="16" textLength="10" lengthAdjust="spacingAndGlyphs">'</text></g>
+<g class="star glow" style="--time:-0.12s"><text x="65.6508" y="44" font-size="17" textLength="10" lengthAdjust="spacingAndGlyphs">+</text></g>
+<g class="star glow" style="--time:-2.30s"><text x="449.96" y="41" font-size="16" textLength="10" lengthAdjust="spacingAndGlyphs">.</text></g>
+<g class="sky glow" style="--time:-4.25s"><text x="171.509" y="37" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">'</text></g>
+<g class="star glow" style="--time:-0.85s"><text x="339.649" y="36" font-size="14" textLength="10" lengthAdjust="spacingAndGlyphs">*</text></g>
+<g class="sky glow" style="--time:-2.18s"><text x="445.217" y="72" font-size="14" textLength="10" lengthAdjust="spacingAndGlyphs">*</text></g>
+<g class="sky glow" style="--time:-4.65s"><text x="410.163" y="25" font-size="19" textLength="10" lengthAdjust="spacingAndGlyphs">+</text></g>
+<g class="star glow" style="--time:-2.44s"><text x="111.771" y="34" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">.</text></g>
+<g class="sky glow" style="--time:-3.46s"><text x="496.907" y="59" font-size="16" textLength="10" lengthAdjust="spacingAndGlyphs">.</text></g>
+<g class="star glow" style="--time:-1.73s"><text x="486.781" y="89" font-size="18" textLength="10" lengthAdjust="spacingAndGlyphs">*</text></g>
+<g class="sky glow" style="--time:-0.57s"><text x="482.258" y="40" font-size="19" textLength="10" lengthAdjust="spacingAndGlyphs">*</text></g>
+<g class="star glow" style="--time:-1.89s"><text x="61.9501" y="92" font-size="17" textLength="10" lengthAdjust="spacingAndGlyphs">*</text></g>
+<g class="star glow" style="--time:-2.29s"><text x="73.8447" y="100" font-size="16" textLength="10" lengthAdjust="spacingAndGlyphs">'</text></g>
+<g class="star comet" style="--time:-5.30s"><text x="116.1" y="32" font-size="16" textLength="80" lengthAdjust="spacingAndGlyphs">* . .  .</text></g>
+<g class="sky drift" style="--time:-3.09s"><text x="120.208" y="59" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-3.36s"><text x="115.281" y="15" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-5.65s"><text x="72.898" y="44" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-1.02s"><text x="120.946" y="28" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-4.65s"><text x="93.6394" y="48" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-3.70s"><text x="18.1559" y="23" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="star comet" style="--time:-0.80s"><text x="423.9" y="32" font-size="16" textLength="80" lengthAdjust="spacingAndGlyphs">* . .  .</text></g>
+<g class="sky drift" style="--time:-2.30s"><text x="502.022" y="59" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-1.02s"><text x="507.314" y="29" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-2.01s"><text x="506.503" y="47" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-3.07s"><text x="478.883" y="46" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-0.34s"><text x="426.971" y="20" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="sky drift" style="--time:-1.30s"><text x="404.608" y="28" font-size="13" textLength="10" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g class="warm wave" style="--time:-0.70s"><text x="260" y="54" font-size="18" textLength="20" lengthAdjust="spacingAndGlyphs">&lt;3</text></g>
+<g class="purr" style="--time:0s">
+<g class="" style="--time:0s">
+<g class="cool "><text x="150" y="80" font-size="17" textLength="90" lengthAdjust="spacingAndGlyphs">  /\___/\</text></g>
+<g class="cool "><text x="150" y="97" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> (       )</text></g>
+<g class="cool "><text x="150" y="114" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> =\__^__/=</text></g>
+</g>
+<g class="cool blink" style="--time:0.00s"><text x="190" y="97" font-size="17" textLength="30" lengthAdjust="spacingAndGlyphs">o o</text></g>
+<g class="cool shut" style="--time:0.00s"><text x="190" y="97" font-size="17" textLength="30" lengthAdjust="spacingAndGlyphs">- -</text></g>
+<g class="cool squint" style="--time:0.00s"><text x="190" y="97" font-size="17" textLength="30" lengthAdjust="spacingAndGlyphs">^ ^</text></g>
+</g>
+<g class="" style="--time:0s">
+<g class="cool "><text x="150" y="131" font-size="17" textLength="90" lengthAdjust="spacingAndGlyphs">  /  :  \</text></g>
+<g class="cool "><text x="150" y="148" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> / |   | \</text></g>
+<g class="cool "><text x="150" y="165" font-size="17" textLength="110" lengthAdjust="spacingAndGlyphs">(  |   |  )</text></g>
+<g class="cool "><text x="150" y="182" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> `-U---U-'</text></g>
+</g>
+<g class="purr" style="--time:-1.55s">
+<g class="" style="--time:0s">
+<g class="warm "><text x="290" y="80" font-size="17" textLength="90" lengthAdjust="spacingAndGlyphs">  /\___/\</text></g>
+<g class="warm "><text x="290" y="97" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> (       )</text></g>
+<g class="warm "><text x="290" y="114" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> =\__^__/=</text></g>
+</g>
+<g class="warm blink" style="--time:-1.55s"><text x="330" y="97" font-size="17" textLength="30" lengthAdjust="spacingAndGlyphs">O O</text></g>
+<g class="warm shut" style="--time:-1.55s"><text x="330" y="97" font-size="17" textLength="30" lengthAdjust="spacingAndGlyphs">- -</text></g>
+<g class="warm squint" style="--time:-1.55s"><text x="330" y="97" font-size="17" textLength="30" lengthAdjust="spacingAndGlyphs">^ ^</text></g>
+</g>
+<g class="" style="--time:0s">
+<g class="warm "><text x="290" y="131" font-size="17" textLength="90" lengthAdjust="spacingAndGlyphs">  /  :  \</text></g>
+<g class="warm "><text x="290" y="148" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> / |   | \</text></g>
+<g class="warm "><text x="290" y="165" font-size="17" textLength="110" lengthAdjust="spacingAndGlyphs">(  |   |  )</text></g>
+<g class="warm "><text x="290" y="182" font-size="17" textLength="100" lengthAdjust="spacingAndGlyphs"> `-U---U-'</text></g>
+</g>
+<g class="first" style="--time:0s">
+<g class="cool "><text x="100" y="131" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">  __ </text></g>
+<g class="cool "><text x="100" y="148" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs"> /  )</text></g>
+<g class="cool "><text x="100" y="165" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">(    </text></g>
+<g class="cool "><text x="100" y="182" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs"> `---</text></g>
+</g>
+<g class="first" style="--time:-1.12s">
+<g class="warm "><text x="400" y="131" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs"> __  </text></g>
+<g class="warm "><text x="400" y="148" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">(  \ </text></g>
+<g class="warm "><text x="400" y="165" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">    )</text></g>
+<g class="warm "><text x="400" y="182" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">---' </text></g>
+</g>
+<g class="other" style="--time:0s">
+<g class="cool "><text x="100" y="148" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">  _  </text></g>
+<g class="cool "><text x="100" y="165" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs"> / ) </text></g>
+<g class="cool "><text x="100" y="182" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs"> `---</text></g>
+</g>
+<g class="other" style="--time:-1.12s">
+<g class="warm "><text x="400" y="148" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">  _  </text></g>
+<g class="warm "><text x="400" y="165" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs"> ( \ </text></g>
+<g class="warm "><text x="400" y="182" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">---' </text></g>
+</g>
+<g class="last" style="--time:0s">
+<g class="cool "><text x="100" y="165" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">  _  </text></g>
+<g class="cool "><text x="100" y="182" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs"> (_--</text></g>
+</g>
+<g class="last" style="--time:-1.12s">
+<g class="warm "><text x="400" y="165" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">  _  </text></g>
+<g class="warm "><text x="400" y="182" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">--_) </text></g>
+</g>
+<g class="roof "><text x="0" y="184" font-size="17" textLength="160" lengthAdjust="spacingAndGlyphs">________________</text></g>
+<g class="roof "><text x="390" y="184" font-size="17" textLength="150" lengthAdjust="spacingAndGlyphs">_______________</text></g>
+<g class="roof "><text x="250" y="184" font-size="17" textLength="50" lengthAdjust="spacingAndGlyphs">_____</text></g>
+<g class="roof glow" style="--time:0.00s"><text x="0" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-0.50s"><text x="60" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-1.00s"><text x="120" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-1.49s"><text x="180" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-1.99s"><text x="240" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-2.49s"><text x="300" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-2.99s"><text x="360" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-3.49s"><text x="420" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+<g class="roof glow" style="--time:-3.98s"><text x="480" y="200" font-size="14" textLength="60" lengthAdjust="spacingAndGlyphs">`----'</text></g>
+</svg>
